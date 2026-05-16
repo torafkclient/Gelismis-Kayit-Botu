@@ -1,0 +1,23 @@
+{
+  "colors": {
+    "primary": "#5865F2",
+    "success": "#57F287",
+    "danger": "#ED4245"
+  },
+  "roles": {
+    "staff": "YETKILI_ROL_ID",
+    "male": "ERKEK_ROL_ID",
+    "female": "KADIN_ROL_ID",
+    "unregistered": "KAYITSIZ_ROL_ID"
+  },
+  "channels": {
+    "register": "KAYIT_KANAL_ID",
+    "log": "LOG_KANAL_ID",
+    "welcome": "HOSGELDIN_KANAL_ID",
+    "teyit_voice": "TEYIT_SES_KANAL_ID"
+  },
+  "settings": {
+    "voice_required": true,
+    "ai_model": "llama-3.3-70b-versatile"
+  }
+}
